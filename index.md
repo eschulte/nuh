@@ -39,7 +39,7 @@ The conditions that we face are the result of deliberate choices by the people w
 
 Join us, the National Union of the Homeless, the Nonviolent Medicaid Army, and the National Welfare Rights Union as we organize to unite our class to end this system that profits from poverty, homelessness and death and to create a society organized around our human rights to health, housing, food, clean air, water and soil and lives of dignity so that we can together thrive, not merely survive. 
 
-**YOU ONLY GET WHAT YOU ARE ORGANIZED TO TAKE!**
+### **YOU ONLY GET WHAT YOU ARE ORGANIZED TO TAKE!**
 
 
 
