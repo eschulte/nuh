@@ -13,7 +13,8 @@ hashtags:
   - PowerNotPity
   - ChangeNotCharity
 date: 2026-12-05
-title: Winter Offensive Organizing Drive 2026/27
+title: "Winter Offensive Organizing Drive 2026/27"
+preview_image: /img/NUH-logo-Idea.jpeg
 ---
 
 ## NUH 2026 WINTER OFFENSIVE STATEMENT 
