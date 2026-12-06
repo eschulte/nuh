@@ -27,7 +27,7 @@ It's the time of year when the poor are exploited for fundraising events, where 
 
 This year our annual Winter Offensive organizing drive stands in contrast to the United States' 250th anniversary celebration. We highlight the ongoing suffering of the growing population of the poor and unhoused in this country. We work together to fulfill our mission statement, declaring that “we commit our lives to ending homelessness and poverty and to work tirelessly for the human right to life, liberty, and the pursuit of happiness, for social and economic justice for all.” 
 
-Again we shout: **HOUSING and HEALTHCARE NOW! NO MORE DEATH ON THE STREETS BOTH HERE AND ABROAD!*"
+Again we shout: **HOUSING and HEALTHCARE NOW! NO MORE DEATH ON THE STREETS BOTH HERE AND ABROAD!**
 
 The Kairos Center and the Center on Poverty and Social Policy at Columbia University put together research that now shows about 53 percent of the population — or 180 million people — “are poor, low-income or economically fragile” Just 8 years ago that number was 140 million.
 
@@ -53,7 +53,7 @@ The conditions that we face are the result of deliberate choices by the people w
 
 Join us, the National Union of the Homeless, the Nonviolent Medicaid Army, and the National Welfare Rights Union as we organize to unite our class to end this system that profits from poverty, homelessness and death and to create a society organized around our human rights to health, housing, food, clean air, water and soil and lives of dignity so that we can together thrive, not merely survive. 
 
-## YOU ONLY GET WHAT YOU ARE ORGANIZED TO TAKE! 
+#### YOU ONLY GET WHAT YOU ARE ORGANIZED TO TAKE! 
 
 
 ![NUH Logo](/img/NUH_logo_Idea.jpeg)
