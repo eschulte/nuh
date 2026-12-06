@@ -14,7 +14,7 @@ hashtags:
   - ChangeNotCharity
 date: 2026-12-05
 title: "Winter Offensive Organizing Drive 2026/27"
-preview_image: /img/NUH-logo-Idea.jpeg
+preview_image: /img/NUH_logo_Idea.jpeg
 ---
 
 ## NUH 2026 WINTER OFFENSIVE STATEMENT 
