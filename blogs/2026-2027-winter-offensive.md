@@ -56,6 +56,7 @@ Join us, the National Union of the Homeless, the Nonviolent Medicaid Army, and t
 ## YOU ONLY GET WHAT YOU ARE ORGANIZED TO TAKE! 
 
 
+![NUH Logo](/img/NUH_logo_Idea.jpeg)
 
 
 
@@ -75,6 +76,3 @@ Union Chapter!
 
 To learn more about the Winter Offensive check out
 [The Homeless Union and the Winter Offensive to Organize the Poor and Dispossessed](https://universityofthepoor.org/homeless-union-winter-offensive/).
-
-
-![NUH Logo](/img/NUH_logo_Idea.jpeg)
