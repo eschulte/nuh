@@ -3,6 +3,13 @@ layout: default
 title: National Union of the Homeless
 ---
 
+## Mission
+
+<img class="w3-right w3-round w3-half" src='{{ "/img/ron-casanova.jpg" | url }}'>
+
+The heart and soul of the National Union of the Homeless is to commit our lives to ending homelessness and poverty and to work tirelessly for the human right to life, liberty, and the pursuit of happiness, for social and economic justice for all. We dedicate ourselves to raising the awareness of our sisters and brothers, to planning a sustained struggle and to building an organization that can obtain freedom through revolutionary perseverance. We pledge to deepen our personal commitment to end all forms of exploitation, racism, sexism, and abuse. True solidarity demands that we create not only the new society, but also the new human being.
+
+
 ## NUH 2026 WINTER OFFENSIVE STATEMENT 
 
 During the Holiday Season The National Union of the Homeless comes together across 5 U.S. regions, the South, Appalachia, Midwest, West and the Northeast to demand Housing and Healthcare NOW! An End to Genocide and the War Economy! No more death on the streets both here and abroad!  
@@ -41,13 +48,6 @@ Join us, the National Union of the Homeless, the Nonviolent Medicaid Army, and t
 
 ### **YOU ONLY GET WHAT YOU ARE ORGANIZED TO TAKE!**
 
-
-
-## Mission
-
-<img class="w3-right w3-round w3-half" src='{{ "/img/ron-casanova.jpg" | url }}'>
-
-The heart and soul of the National Union of the Homeless is to commit our lives to ending homelessness and poverty and to work tirelessly for the human right to life, liberty, and the pursuit of happiness, for social and economic justice for all. We dedicate ourselves to raising the awareness of our sisters and brothers, to planning a sustained struggle and to building an organization that can obtain freedom through revolutionary perseverance. We pledge to deepen our personal commitment to end all forms of exploitation, racism, sexism, and abuse. True solidarity demands that we create not only the new society, but also the new human being.
 
 ## History (Who We Are)
 
