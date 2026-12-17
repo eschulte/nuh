@@ -31,7 +31,7 @@ Join the National Union of the Homeless.
 <i class="fas fa-wrench"></i> Under Construction <i class="fas fa-wrench"></i>
 </span>
 
-In the mean time you can email us at <a href="mailto:2020nuh@gmail.com">2020nuh@gmail.com</a>.
+In the mean time you can email us at <a href="mailto:2020nuh@gmail.com">2020nuh@gmail.com</a> or reach us at +1 (609) 707-6006.
 
 <form style="opacity:30%;" id="contact-form">
   <label for="fname">First Name:</label><br>
